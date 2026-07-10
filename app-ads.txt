@@ -1,0 +1,8 @@
+# app-ads.txt for Muggins (com.kylemcgahey.Cribbage)
+# AdMob publisher line (derived from app ID ca-app-pub-3452592276854480~...).
+google.com, pub-3452592276854480, DIRECT, f08c47fec0942fa0
+
+# TODO before relying on full mediation demand: replace/extend this file with
+# the COMPLETE block from AdMob console -> app-ads.txt (it adds the Unity Ads
+# and AppLovin partner lines with the correct reseller IDs). The line above is
+# enough for AdMob's own demand to verify.
