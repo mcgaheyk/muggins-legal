@@ -1,8 +1,5 @@
-# app-ads.txt for Muggins (com.kylemcgahey.Cribbage)
-# AdMob publisher line (derived from app ID ca-app-pub-3452592276854480~...).
+# Canonical copy lives at the DOMAIN ROOT — https://mcgaheyk.github.io/app-ads.txt
+# (crawlers strip the path from the store listing's developer website, so this
+# subpath copy is never fetched; kept only so old links don't 404).
+# Google-only per D-0049: the Unity/AppLovin mediation adapters were removed.
 google.com, pub-3452592276854480, DIRECT, f08c47fec0942fa0
-
-# TODO before relying on full mediation demand: replace/extend this file with
-# the COMPLETE block from AdMob console -> app-ads.txt (it adds the Unity Ads
-# and AppLovin partner lines with the correct reseller IDs). The line above is
-# enough for AdMob's own demand to verify.
