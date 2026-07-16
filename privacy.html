@@ -19,7 +19,7 @@
 
 <h1>Privacy Policy</h1>
 <p class="meta">Muggins — a digital cribbage board for iPad and iPhone<br>
-Effective date: July 13, 2026</p>
+Effective date: July 16, 2026</p>
 
 <p>Muggins ("the app") is a digital cribbage pegging board developed by Kyle McGahey
 ("we", "us"). This policy explains what information the app handles, who it is shared
@@ -28,7 +28,7 @@ your game only on your device. It collects no personal information on its own �
 information that leaves your device is the optional feedback you choose to send us
 (described below), plus the anonymized analytics and advertising data handled by the
 third parties described below. If you own Remove&nbsp;Ads or Unlock&nbsp;Everything,
-the advertising components are never even started.</p>
+the app shows no ads, and its advertising components are not started on launch.</p>
 
 <h2>Information we do not collect</h2>
 <p>The app has no user accounts, no sign-in, and no servers of our own. We never collect
@@ -39,10 +39,15 @@ send us — see "Feedback you send us" below.</p>
 
 <h2>Analytics</h2>
 <p>The app uses <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a> to
-understand aggregate usage (for example, how many games are started or completed).
-TelemetryDeck is designed for privacy: it receives an anonymized (hashed) device
-identifier and product-interaction events only. This data is not linked to you, is not
-used for tracking, and contains no personal information.</p>
+understand aggregate usage. TelemetryDeck is designed for privacy: it receives an
+anonymized (hashed) device identifier and the events the app sends. Those events
+include facts about game sessions (for example that a game started, completed, was
+resumed, or was abandoned, along with gameplay facts like the number of pegs played
+and whether the result was a skunk), purchase activity (the product identifier when a
+purchase is attempted, completes, or is restored — never your payment details, which
+stay with Apple), and app-health signals (for example that a saved game was recovered
+or a save failed to write). This data is not linked to you, is not used for tracking,
+and contains no personal information.</p>
 
 <h2>Advertising</h2>
 <p>Unless you own Remove&nbsp;Ads or Unlock&nbsp;Everything, the app shows banner ads
@@ -72,18 +77,23 @@ and <a href="https://policies.google.com/privacy">Google — Privacy policy</a>.
       Settings&nbsp;&gt;&nbsp;Privacy&nbsp;&amp;&nbsp;Security&nbsp;&gt;&nbsp;Tracking.</li>
   <li><strong>GDPR consent (EEA, UK, and Switzerland):</strong> before any ads are
       shown, Google's consent flow asks for your choices about personalized advertising,
-      as required by the GDPR. If you decline the consent the ads require, the
-      advertising components are never started and the app shows no ads at all.
-      Declining still lets you use the full app, and you can revisit your choices any
-      time with "Privacy settings" in the app menu.</li>
+      as required by the GDPR. The app follows the result of that flow: it requests ads
+      only when your recorded choices allow ad requests at all. Depending on what you
+      choose, Google may show no ads or may show limited, non-personalized ads where
+      your choices and the law permit. Declining still lets you use the full app, and
+      you can revisit your choices any time with "Privacy settings" in the app
+      menu.</li>
   <li><strong>California (CCPA/CPRA):</strong> disclosing device identifiers to Google
       for advertising may count as "sharing" under California law. You can limit it by
       declining the tracking prompt above, or at any time in
       Settings&nbsp;&gt;&nbsp;Privacy&nbsp;&amp;&nbsp;Security&nbsp;&gt;&nbsp;Tracking.</li>
   <li><strong>Remove Ads and Unlock Everything:</strong> owning either the one-time
-      Remove&nbsp;Ads purchase or the Unlock&nbsp;Everything bundle removes all
-      advertising permanently. When either is owned, the advertising components are
-      never initialized at all.</li>
+      Remove&nbsp;Ads purchase or the Unlock&nbsp;Everything bundle removes all ad
+      views permanently. When the app launches and already knows the purchase is owned,
+      the advertising components are never started. If you buy during a session in
+      which ads had already started, ad views disappear immediately and no further ads
+      load, but components already running stay loaded until the app next
+      launches.</li>
 </ul>
 
 <h2>Purchases</h2>
@@ -104,9 +114,13 @@ model (for example, "iPhone16,2"). Nothing is sent unless you choose to submit f
 and the app does not attach your name, email address, or any account or advertising
 identifier.</p>
 <p>To deliver the message, the submission is processed by
-<a href="https://web3forms.com/privacy">Web3Forms</a>, a third-party form-to-email service
-acting on our behalf solely to relay your message to us by email; their handling of the
-submission is described in their own privacy policy. We use feedback only to respond to
+<a href="https://web3forms.com/privacy">Web3Forms</a>, a third-party form-to-email
+service acting on our behalf. Like any web service, Web3Forms receives the submission's
+ordinary network metadata — including your IP address — and may keep service logs. It
+stores submissions in order to deliver them, retains them under its own policies, and
+may run automated spam filtering on them, which can involve spam-detection services
+such as CleanTalk or Akismet. Its handling of the submission is described in its own
+privacy policy, linked above. We use feedback only to respond to
 you and to improve the app, and we keep it only as long as needed for those purposes.
 If you include personal information in the message itself,
 that is your choice — and you can ask us to delete feedback you have sent by contacting
